@@ -1,0 +1,43 @@
+
+HOOK Swarm
+{"decision":"deny","reason":"[subagent-dispatch] the firstmate primary dispatches through the fleet, not the harness's own delegation tools: work started that way has no durable fleet record, leaves every firstmate guard inert, and dies with this session. Instead, first classify the work under the AGENTS.md intake contract, then use bin/fm-brief.sh followed by bin/fm-spawn.sh for dispatched work (blocked tool: Swarm, delegation-shaped on \"swarm\"). Launch the session with FM_ALLOW_SUBAGENT=1 for a deliberate exception."}
+exit=0
+
+HOOK swarm
+{"decision":"deny","reason":"[subagent-dispatch] the firstmate primary dispatches through the fleet, not the harness's own delegation tools: work started that way has no durable fleet record, leaves every firstmate guard inert, and dies with this session. Instead, first classify the work under the AGENTS.md intake contract, then use bin/fm-brief.sh followed by bin/fm-spawn.sh for dispatched work (blocked tool: swarm, delegation-shaped on \"swarm\"). Launch the session with FM_ALLOW_SUBAGENT=1 for a deliberate exception."}
+exit=0
+
+HOOK SwarmCreate
+{"decision":"deny","reason":"[subagent-dispatch] the firstmate primary dispatches through the fleet, not the harness's own delegation tools: work started that way has no durable fleet record, leaves every firstmate guard inert, and dies with this session. Instead, first classify the work under the AGENTS.md intake contract, then use bin/fm-brief.sh followed by bin/fm-spawn.sh for dispatched work (blocked tool: SwarmCreate, delegation-shaped on \"swarm\"). Launch the session with FM_ALLOW_SUBAGENT=1 for a deliberate exception."}
+exit=0
+
+HOOK Read
+exit=0
+
+HOOK mcp__example__swarm
+exit=0
+
+TRUST before registration
+exit=1
+
+TRUST ordinary mode on clone
+error: refusing to pre-register agy trust: '{run-worktree}/.gate-test-fixture/clone' is a primary checkout, not an isolated worktree
+exit=1
+
+TRUST relaunch clone
+trusted: {run-worktree}/.gate-test-fixture/clone
+exit=0
+
+TRUST after registration
+exit=0
+
+TRUST primary refusal
+error: refusing to pre-register agy trust: '{run-worktree}/.gate-test-fixture/project' is the project primary checkout, not an isolated relaunch copy
+exit=1
+
+TRUST stored settings
+{
+  "trustedWorkspaces": [
+    "{run-worktree}/.gate-test-fixture/clone"
+  ]
+}
