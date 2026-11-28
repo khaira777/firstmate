@@ -1,0 +1,37 @@
+
+Probe before settings exist
+exit=1
+missing settings remained absent
+
+Register standalone clone sharing root
+trusted: {run-worktree}/.agy-live.PBMzue/clone
+exit=0
+
+Register project linked worktree
+trusted: {run-worktree}/.agy-live.PBMzue/linked
+exit=0
+
+Probe registered clone
+exit=0
+
+Probe unrelated repository
+exit=1
+settings bytes unchanged after probes
+
+Refuse project primary checkout
+error: refusing to pre-register agy trust: '{run-worktree}/.agy-live.PBMzue/project' is the project primary checkout, not an isolated relaunch copy
+exit=1
+
+Refuse unrelated standalone repository
+error: refusing to pre-register agy trust: '{run-worktree}/.agy-live.PBMzue/unrelated' does not share git history with project '{run-worktree}/.agy-live.PBMzue/project'
+exit=1
+
+Refuse linked worktree of a different repository despite shared root
+error: refusing to pre-register agy trust: '{run-worktree}/.agy-live.PBMzue/foreign-linked' is a linked worktree of a different repository, not a relaunch copy of '{run-worktree}/.agy-live.PBMzue/project'
+exit=1
+settings bytes unchanged after refusals
+clone recorded=true
+linked recorded=true
+project recorded=false
+unrelated recorded=false
+foreign recorded=false
