@@ -1,0 +1,7 @@
+$ bin/fm-teardown.sh task-x1 while project lock is held for 2 seconds
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-phase-tmp/lab
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+REFUSED: task task-x1's recorded worktree {run-worktree}/.test-phase-tmp/lab/pool/.treehouse/project-08da82/1/project is also task mate-x's recorded home.
+Returning that pool slot would kill mate-x's processes and reset its copy, so nothing was changed - not even with --force.
+Reconcile whichever record is wrong (bin/fm-crew-state.sh task-x1; bin/fm-crew-state.sh mate-x), then re-run teardown.
+exit=1; elapsed=3s; lock holder exit=0; secondmate data=absent

@@ -1,0 +1,27 @@
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/c3c01d96802c/01M8HCBAB636ZS25K9XTYPVPA0/.test-phase-tmp/lab/pool/.treehouse/project-08da82/1/project. Run 'treehouse return ~/.no-mistakes/worktrees/c3c01d96802c/01M8HCBAB636ZS25K9XTYPVPA0/.test-phase-tmp/lab/pool/.treehouse/project-08da82/1/project' to release it.
+error connecting to {run-worktree}/.test-phase-tmp/lab/tmux/tmux-501/fm-lab (File name too long)
+$ bin/fm-teardown.sh task-x1 (secondmate shares claimed slot)
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-phase-tmp/lab
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  2 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REFUSED: task task-x1's recorded worktree {run-worktree}/.test-phase-tmp/lab/pool/.treehouse/project-08da82/1/project is also task mate-x's recorded home.
+Returning that pool slot would kill mate-x's processes and reset its copy, so nothing was changed - not even with --force.
+Reconcile whichever record is wrong (bin/fm-crew-state.sh task-x1; bin/fm-crew-state.sh mate-x), then re-run teardown.
+exit=1; task record=present; secondmate data=present
+$ bin/fm-teardown.sh task-x1 (stale ship record shares claimed slot)
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-phase-tmp/lab
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+teardown: reaping leaked worktree process(es) for task-x1: 15259
+🌳 Worktree returned to pool.
+error: tmux window firstmate:fm-task-x1 could not be read after its close, so whether it survived is unknown
+error: the tmux endpoint firstmate:fm-task-x1 for task-x1 could not be closed, so it may still be live.
+error: stopping this cleanup without removing the task's records, so the record naming firstmate:fm-task-x1 is still here to reconcile from.
+error: that retention is not durable across a session start: if this task carries a backlog transition, the next session replays its pending close and removes the retained record, so reconcile the surviving endpoint yourself rather than trusting the retention.
+error: rerun teardown once the close can succeed, or rerun with --force to discard this task's records deliberately.
+exit=1; task record=present; stale record=present

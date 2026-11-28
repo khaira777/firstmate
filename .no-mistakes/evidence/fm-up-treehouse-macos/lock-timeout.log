@@ -1,0 +1,4 @@
+$ bin/fm-teardown.sh task-x1 while project lock is held beyond 15 seconds
+REFUSED: another Treehouse slot allocation or return is in progress for {run-worktree}/.test-phase-tmp/lab/project; nothing was changed
+.test-phase-tmp/lock-timeout.sh: line 15: 17309 Terminated: 15          ( fm_lock_try_acquire "$lock" || exit 1; touch "$lab/ready"; sleep 20; fm_lock_release "$lock" )
+exit=1; elapsed=15s; lock holder exit=143; secondmate data=absent
