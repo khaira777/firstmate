@@ -1,0 +1,14 @@
+[?2026$p[?2027$p]11;?]7501;?[>4m[?1049h[?25l[?5W[?2004h[>4;2m[>5u[?u[H[2J
+[6G▄▀▀▄
+[5G▀▀▀▀▀▀
+[4G▀▀▀▀▀▀▀▀
+  ▄▀▀    ▀▀▄
+ ▄▀▀      ▀▀▄
+
+ Welcome to the Antigravity CLI. You are currently not signed in.
+
+ ⣷  Signing in... Select login method:
+ > 1. Google OAuth
+[4G2. Use a Google Cloud project
+
+[4G[1m↑/↓[m Navigate · [1menter[m Select

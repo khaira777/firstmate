@@ -1,0 +1,18 @@
+Unregistered clone probe: exit 1
+
+Fresh worktree rejects standalone clone: exit 1
+error: refusing to pre-register agy trust: '{run-worktree}/.agy-live.wpzi28dh/clone' is a primary checkout, not an isolated worktree
+Register standalone relaunch clone: exit 0
+trusted: {run-worktree}/.agy-live.wpzi28dh/clone
+Registered clone probe: exit 0
+
+Reject project primary: exit 1
+error: refusing to pre-register agy trust: '{run-worktree}/.agy-live.wpzi28dh/project' is the project primary checkout, not an isolated relaunch copy
+Probe rejects missing logical alias: exit 1
+
+Settings retained after refusal and read-only probes: {
+  "trustedWorkspaces": [
+    "{run-worktree}/.agy-live.wpzi28dh/clone"
+  ],
+  "otherSetting": "preserved"
+}
