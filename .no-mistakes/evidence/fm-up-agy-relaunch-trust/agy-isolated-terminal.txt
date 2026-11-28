@@ -1,0 +1,16 @@
+Real agy launched in pre-trusted standalone clone with disposable HOME and 120x30 PTY.
+
+▄▀▀▄
+▀▀▀▀▀▀
+▀▀▀▀▀▀▀▀
+  ▄▀▀    ▀▀▄
+ ▄▀▀      ▀▀▄
+
+ Welcome to the Antigravity CLI. You are currently not signed in.
+
+ ⣾  Signing in... ⣷  Select login method:
+ > 1. Google OAuth
+2. Use a Google Cloud project
+
+↑/↓ Navigate · enter Select
+Process exit after bounded observation: 0

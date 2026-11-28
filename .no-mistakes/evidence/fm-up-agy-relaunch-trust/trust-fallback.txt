@@ -1,0 +1,5 @@
+Registration against read-only pre-trusted store:
+error: refusing to pre-register agy trust: '{run-worktree}/.validation-agy/live/home/.gemini/antigravity-cli/settings.json' is not writable
+registration refused as expected
+Read-only trust probe after registration refusal: trusted
+Probe of unregistered logical symlink path: not trusted as expected

@@ -1,0 +1,16 @@
+Standalone clone registration:
+trusted: {run-worktree}/.validation-agy/live/clone
+Read-only trust probe: trusted
+Persisted settings: {
+  "trustedWorkspaces": [
+    "{run-worktree}/.validation-agy/live/clone"
+  ],
+  "other": "preserved"
+}
+
+Primary checkout refusal:
+error: refusing to pre-register agy trust: '{run-worktree}/.validation-agy/live/project' is the project primary checkout, not an isolated relaunch copy
+refused as expected
+Fresh spawn mode rejects standalone clone:
+error: refusing to pre-register agy trust: '{run-worktree}/.validation-agy/live/clone' is a primary checkout, not an isolated worktree
+refused as expected
